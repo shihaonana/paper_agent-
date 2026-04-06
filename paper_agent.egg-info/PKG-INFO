@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: paper-agent
+Version: 0.1.0
+Summary: An academic paper research agent for searching, analyzing papers, exporting Excel reports, and answering writing questions.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: langgraph>=0.2.60
+Requires-Dist: langchain>=0.3.20
+Requires-Dist: openai>=1.75.0
+Requires-Dist: pydantic>=2.11.0
+Requires-Dist: pydantic-settings>=2.8.0
+Requires-Dist: httpx>=0.28.1
+Requires-Dist: pandas>=2.2.3
+Requires-Dist: openpyxl>=3.1.5
+Requires-Dist: python-dotenv>=1.1.0
+Requires-Dist: fastapi>=0.115.12
+Requires-Dist: uvicorn>=0.34.0
+Requires-Dist: tenacity>=9.1.2
+Requires-Dist: orjson>=3.10.16
